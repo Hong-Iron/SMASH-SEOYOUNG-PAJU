@@ -1,0 +1,34 @@
+{
+ "region": "경기 파주시 월롱면",
+ "nameEn": "Seoyoung University Paju Campus",
+ "added": "2026-12-11",
+ "rank": 371,
+ "total": 415,
+ "nearby": [
+  {
+   "code": "DOOWON-PAJU",
+   "campus": "두원공과대학교 파주캠퍼스",
+   "km": 2.7
+  },
+  {
+   "code": "WOONGJI",
+   "campus": "웅지세무대학교",
+   "km": 3.4
+  },
+  {
+   "code": "JOONGBU-GOYANG",
+   "campus": "중부대학교 고양캠퍼스",
+   "km": 16.2
+  },
+  {
+   "code": "DGU-BIOMEDI",
+   "campus": "동국대학교 바이오메디캠퍼스",
+   "km": 16.6
+  },
+  {
+   "code": "NONGHYUP",
+   "campus": "농협대학교",
+   "km": 20.4
+  }
+ ]
+}
